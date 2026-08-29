@@ -8,7 +8,7 @@
 
 It is a **Python library** used for:
 
-* working with **arrays**
+* working with **arrays (1D, 2D, 3D)**
 * performing **mathematical operations**
 * handling **large data efficiently**
 
@@ -37,7 +37,7 @@ Normal Python list:
 
 ## ✅ Solution: NumPy Arrays
 
-<pre class="overflow-visible! px-0!" data-start="954" data-end="1055"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><div class="cm-content q9tKkq_readonly"><span class="ͼn">import</span><span></span><span class="ͼt">numpy</span><span></span><span class="ͼn">as</span><span></span><span class="ͼt">np</span><br/><br/><span class="ͼt">a</span><span></span><span class="ͼn">=</span><span></span><span class="ͼt">np</span><span class="ͼn">.</span><span>array([</span><span class="ͼq">1</span><span>, </span><span class="ͼq">2</span><span>, </span><span class="ͼq">3</span><span>, </span><span class="ͼq">4</span><span>])</span><br/><span class="ͼt">b</span><span></span><span class="ͼn">=</span><span></span><span class="ͼt">np</span><span class="ͼn">.</span><span>array([</span><span class="ͼq">5</span><span>, </span><span class="ͼq">6</span><span>, </span><span class="ͼq">7</span><span>, </span><span class="ͼq">8</span><span>])</span><br/><br/><span class="ͼt">print</span><span>(</span><span class="ͼt">a</span><span></span><span class="ͼn">+</span><span></span><span class="ͼt">b</span><span>)</span></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
+<pre class="overflow-visible! px-0!" data-start="954" data-end="1055"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><div class="cm-content q9tKkq_readonly"><span class="ͼn">import </span><span></span><span class="ͼt">numpy</span><span></span><span class="ͼn">as <span><span></span><span class="ͼt">np</span><br/><br/><span class="ͼt"> a</span><span></span><span class="ͼn">=</span><span></span><span class="ͼt"> np</span><span class="ͼn">.</span><span>array([</span><span class="ͼq">1</span><span>, </span><span class="ͼq">2</span><span>, </span><span class="ͼq">3</span><span>, </span><span class="ͼq">4</span><span>])</span><br/><span class="ͼt">b</span><span></span><span class="ͼn">=</span><span></span><span class="ͼt">np</span><span class="ͼn">.</span><span>array([</span><span class="ͼq">5</span><span>, </span><span class="ͼq">6</span><span>, </span><span class="ͼq">7</span><span>, </span><span class="ͼq">8</span><span>])</span><br/><br/><span class="ͼt">print</span><span>(</span><span class="ͼt">a</span><span></span><span class="ͼn">+</span><span></span><span class="ͼt">b</span><span>)</span></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
 
 👉 Output:
 
@@ -162,6 +162,8 @@ You use:
 
 ---
 
+    
+
 ### 4️⃣ Range
 
 <pre class="overflow-visible! px-0!" data-start="2509" data-end="2542"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><div class="cm-content q9tKkq_readonly"><span class="ͼt">np</span><span class="ͼn">.</span><span>arange(</span><span class="ͼq">0</span><span>, </span><span class="ͼq">10</span><span>, </span><span class="ͼq">2</span><span>)</span></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
@@ -226,7 +228,6 @@ That means:
 ## 🧪 Practice Questions
 
 <pre class="overflow-visible! px-0!" data-start="3356" data-end="3523"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><div class="cm-content q9tKkq_readonly"><span class="ͼl"># Q1: Create a NumPy array of 5 elements</span><br/><span class="ͼl"># Q2: Multiply all elements by 3</span><br/><span class="ͼl"># Q3: Find the mean of the array</span><br/><span class="ͼl"># Q4: Create an array from 0 to 20 with step 2</span></div></div></div></div></div></div></div></div></div></div></div></div></pre>
-
 
 # 🚀 Why NumPy is Faster than Python Lists
 
