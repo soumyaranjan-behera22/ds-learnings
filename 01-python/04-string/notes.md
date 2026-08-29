@@ -17,8 +17,6 @@ strip() function starting and ending space remove karta hai input dete time me h
 
 small letter ko capital bana deta hai (`a` → `A`)
 
-
-
 # Python Strings Notes
 
 ## 1. What is a String
@@ -291,8 +289,6 @@ Output
 | split()   | O(n)            |
 | join()    | O(n)            |
 | count()   | O(n)            |
-
-
 
 # Python List Notes
 
@@ -609,7 +605,6 @@ Lists are:
 * reverse()
 * extend()
 
-
 # Python Tuple Notes
 
 ## 1. What is a Tuple
@@ -863,7 +858,6 @@ Example:
 * Ordered
 * Allow duplicates
 * Faster than lists
-
 
 # Python Dictionary Notes
 
