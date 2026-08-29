@@ -67,7 +67,7 @@
       "version": 171,
       "versionNonce": 1960411250,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1780138349496,
       "link": null,
       "locked": false,
@@ -104,7 +104,7 @@
       "version": 79,
       "versionNonce": 920761906,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1780138360159,
       "link": null,
       "locked": false,
@@ -141,7 +141,7 @@
       "version": 49,
       "versionNonce": 370341998,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1780138431367,
       "link": null,
       "locked": false,
@@ -245,10 +245,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        357.59999593098973,
-        4.975001017252566
-      ]
+      "lastCommittedPoint": null
     }
   ],
   "appState": {
