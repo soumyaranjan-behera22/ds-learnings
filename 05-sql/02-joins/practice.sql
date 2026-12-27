@@ -256,7 +256,7 @@ WHERE emp_proj.project_id IS NULL
 -- Employee Name
 -- Hours Worked
 -- Only for the highest-budget project.
-
+show DATABASEs;
 SELECT proj.project_name, proj.budget, emp_proj.hours_worked
 from projects proj
 join employee_project emp_proj

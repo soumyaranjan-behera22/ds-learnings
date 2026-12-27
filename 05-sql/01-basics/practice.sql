@@ -1,5 +1,7 @@
--- Active: 1775851316389@@127.0.0.1@3306
+-- Active: 1793210462876@@127.0.0.1@3306@mysql
 CREATE DATABASE CompanyDB;
+
+show databases;
 
 use CompanyDB;
 Create table Departments

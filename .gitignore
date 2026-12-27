@@ -1,2 +1,9 @@
 Project/
 .vscode/
+.DS_Store
+Icon?
+.venv/
+venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
